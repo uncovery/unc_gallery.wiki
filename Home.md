@@ -1,3 +1,1 @@
-Welcome to the unc_gallery wiki!
-
-We will have the full documentation here soon.
+Please refer to the [readme](https://github.com/uncovery/unc_gallery/blob/master/README.md) for help.
